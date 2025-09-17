@@ -1,0 +1,55 @@
+Python ➜ EXE Builder (GUI)
+A simple drag-and-drop GUI tool to compile Python scripts into executables using PyInstaller.
+
+Requirements
+Python installed (3.6+ recommended)
+
+PyInstaller installed (pip install pyinstaller)
+
+Tkinter (usually included with Python)
+
+How to use
+Run the compile_gui.py script:
+
+python compile_gui.py ( or double click on the file in file explorer )
+Use the GUI window to:
+
+Select the Python script you want to compile (click Browse next to “Python script”)
+
+Optionally enter a custom name for the output executable
+
+Choose an output folder for the EXE (default is dist_output)
+
+Optionally select an icon file (.ico or .icns)
+
+Add any extra data files to include (comma-separated paths)
+
+Toggle One-file bundle to create a single .exe file or multiple files
+
+Toggle GUI (hide console) to hide or show the console window when running the EXE
+
+Click the Build button to start compiling.
+
+A new window will open showing the build log output in real time.
+
+After a successful build, a confirmation message will pop up.
+
+Tips
+Leave GUI (hide console) unchecked if your script prints output to the console and you want to see it.
+
+Make sure your script runs correctly with your installed Python version before compiling.
+
+If your EXE does nothing when launched, try enabling the console window for debugging.
+
+The build process runs in a background thread, so the GUI will remain responsive.
+
+Example
+To compile Hello_test.py with:
+
+Single EXE file
+
+Console window hidden (GUI mode)
+
+Output folder as default (dist_output)
+
+Just select the script, ensure options are set accordingly, and click Build.

@@ -1,0 +1,52 @@
+Python Build Toolkit CLI
+A command-line tool to compile Python scripts into executables using PyInstaller.
+
+Requirements
+Python installed (3.6+ recommended)
+
+PyInstaller installed (pip install pyinstaller)
+
+How to use
+Run compile_cli.py with the Python interpreter, specifying your Python script and options.
+
+Basic usage
+
+python compile_cli.py path/to/your_script.py
+This compiles your_script.py with default settings:
+
+Executable named after your script (without .py)
+
+Output directory dist
+
+Multi-file output
+
+Console window hidden (GUI mode)
+
+Common command-line options
+Option	Description	Default
+--name NAME	Name of the output executable	Script filename stem
+--out DIR	Output directory for the executable and build	dist
+--onefile	Bundle everything into a single executable	False
+--console	Show the console window (disable GUI hiding)	False
+--gui	Hide console window (for GUI apps)	False
+
+Example command
+
+python compile_cli.py Hello_test.py --name Hello_test --out "D:\TEst case" --onefile --console
+
+This will:
+
+Compile Hello_test.py into one executable file named Hello_test.exe
+
+Output the executable to D:\TEst case
+
+Show the console window when running the EXE
+
+Notes
+Use --console if you want to see the terminal window (recommended for debugging).
+
+Use --gui if you want to hide the console window (good for GUI apps).
+
+You cannot use both --console and --gui at the same time.
+
+If no console option is specified, the script will default to hiding the console window.
